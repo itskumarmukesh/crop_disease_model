@@ -8,5 +8,8 @@ dependencies:
   - numpy
   - jupyterlab
   - matplotlib
-  -python=3.11
-
+  - python=3.11
+  - pip
+  - pip:
+      - datasets
+      - huggingface_hub
